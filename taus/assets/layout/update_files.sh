@@ -1,0 +1,1 @@
+pyuic5.exe ./ui_files/ust_main_window.ui -o ust_main_window.py
